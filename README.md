@@ -128,6 +128,9 @@ docker compose run --rm api python export_openapi.py /data/openapi.json
     ├── test_core.py      # golden-кейсы T1-T6
     └── test_api.py       # HTTP-контракт
 ```
+## Статья на инфостарт
+[![Infostart](docs/assets/infostart-logo.svg)](https://infostart.ru/1c/reports/2858114/)
+
 
 ## Отличия от исходной спеки
 
