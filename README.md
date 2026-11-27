@@ -129,7 +129,7 @@ docker compose run --rm api python export_openapi.py /data/openapi.json
     └── test_api.py       # HTTP-контракт
 ```
 ## Статья на инфостарт
-[![Infostart](docs/assets/infostart-logo.svg)](https://infostart.ru/1c/reports/2858114/)
+[![Infostart-статья](https://infostart.ru/bitrix/templates/sandbox_empty/assets/tpl/abo/img/logo.svg)](https://infostart.ru/1c/reports/2858114/)
 
 
 ## Отличия от исходной спеки
