@@ -13,6 +13,9 @@ HTTP-сервис: принимает `.xlsx`-выгрузку из 1С и за�
   диапазон с пропусками → `=C2+C5+C9`;
 - детальные строки и колонки вне `columns` не изменяются, исходный файл не перезаписывается.
 
+## Статья на инфостарт
+[![Infostart-статья](https://infostart.ru/bitrix/templates/sandbox_empty/assets/tpl/abo/img/logo.svg)](https://infostart.ru/1c/reports/2858114/)
+
 ## Быстрый старт
 
 ```bash
@@ -128,8 +131,6 @@ docker compose run --rm api python export_openapi.py /data/openapi.json
     ├── test_core.py      # golden-кейсы T1-T6
     └── test_api.py       # HTTP-контракт
 ```
-## Статья на инфостарт
-[![Infostart-статья](https://infostart.ru/bitrix/templates/sandbox_empty/assets/tpl/abo/img/logo.svg)](https://infostart.ru/1c/reports/2858114/)
 
 
 ## Отличия от исходной спеки
